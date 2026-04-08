@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>2026 Mine Sweeper</title>
+    <link rel="stylesheet" src="style.css"/>
+</head>
+<body class="bg-sky-50 flex items-center justify-center min-h-screen font-sans select-none">
+    <div class="bg-white p-6 rounded-xl shadow-lg border-gray-100">
+        <!-- 頂部資訊與控制 -->
+        <div class="flex justify-between items-center mb-4">
+            <h1 class="text-xl font-bold text-gary-800">掃地雷</h1>
+            <div id="status" class="text-red-500 font-bold font-mono text-lg">🚩 10</div>
+            <button onclick="init()" class="bg-gray-100 hover:bg-gray-200 text-gary-700 px-3 py-1 rounded">
+                重設
+            </button>
+        </div>
+        <!-- 遊戲網格 -->
+        <div id="board" class="grid grud-cols-10 bg-gray-400 border border-gray-400 gap-[1px]"></div>
+        <!-- 遊戲訊息 -->
+        <div id="msg" class="mt-4 text-center font-bold h-6 text-gray-800"></div>
+    </div>
+</body>
+</html>
